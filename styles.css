@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Jersey+10&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sanchez:ital@0;1&display=swap');
+
+body {
+  background-color: #f0f0f0;
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  background-color: #2c255d;
+  padding: 10px 20px;
+  border-radius: 50px;
+  box-shadow: 0 4px 10px;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 35px;
+  font-weight: 0;
+  margin-right: 40px;
+  font-family: "Jersey 10", sans-serif;
+  text-decoration: none;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+    margin: 0 10px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  transition: background-color 0.3s, color 0.3s;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 14px;
+}
+.nav-links a:hover {
+  background-color: #1a719c; 
+  color: #ffffff;
+}
+.nav-links a {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-optical-sizing: auto;
+}
